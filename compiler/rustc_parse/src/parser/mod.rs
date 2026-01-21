@@ -190,7 +190,7 @@ pub struct Parser<'a> {
     // or three component tokens (e.g. `>>` into `>` and `>`, or `>>=` into `>`
     // and `>` and `=`), so the parser can consume them one at a time. This
     // process bypasses the normal capturing mechanism (e.g. `num_bump_calls`
-    // will not be incremented), since the "unglued" tokens due not exist in
+    // will not be incremented), since the "unglued" tokens do not exist in
     // the original `TokenStream`.
     //
     // If we end up consuming all the component tokens, this is not an issue,
